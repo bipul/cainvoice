@@ -1,0 +1,7 @@
+pytesseract
+pillow
+python-dateutil
+pydantic
+langchain-openai
+langchain-core
+python-dotenv
